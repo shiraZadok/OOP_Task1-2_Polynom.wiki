@@ -21,3 +21,5 @@ For example:
 
 * Functio_GUI:
 Draw the complex functions in the class.
+
+blob:https://web.whatsapp.com/f98455f8-8e7a-4fe4-848e-e465401828ab
