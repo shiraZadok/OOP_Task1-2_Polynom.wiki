@@ -12,7 +12,7 @@ where a is the coefficient x is the variable and b is the presumption.
 A polynomial is constructed of several monomies
 For example:
  ## ax^b+cx^d-ex^g
-where a,c,e are coefficients, x is variable and b,d,g are power.
+where a,c,e are coefficients, x is variable and b,d,g are power that is an integer(none negative).
 
 * Complex Function:
 that build from Polynom and Monom that are connected by different operators
