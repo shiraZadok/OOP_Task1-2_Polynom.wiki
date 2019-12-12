@@ -1,6 +1,6 @@
-## Monom class:
+## Monom&Polynom class:
 
-The main functions that the monom department implementing:
+The main functions that the monom department and the polynom department implementing:
 * Add - Monom+Monom, Polynom+Monom , Polynom+Polynom.
 
 * Multiply - Monom*Monom, Polynom*Monom , Polynom*Polynom.
