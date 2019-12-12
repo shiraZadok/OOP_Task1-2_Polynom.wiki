@@ -1,10 +1,15 @@
 ## Complex Function class:
+
 Main Methods in Complex_Function:
+
+In all of the following functions, the algorithm works in the same way so that it implants an arithmetic operation between two functions, making them one complex function.
+If the original complex function on which we want to do the operation has no function on the right, then we will put the other function on the right and plant between the two arithmetic action functions.
+
 * Plus
 
 * Mul 
 
-* Div
+* Div - note Must not divide by 0
 
 * Max
 
