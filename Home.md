@@ -3,7 +3,7 @@
 
 The project deals with Four main departments:
 * Monom:
-Monom is built from a coefficient, variable (in our project it is only x) and powe.
+Monom is built from a coefficient, variable (in our project it is only x) and power.
 For example:
  ## ax ^ b
 where a is the coefficient x is the variable and b is the presumption.
