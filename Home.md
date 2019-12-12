@@ -6,7 +6,7 @@ The project deals with Four main departments:
 Monom is built from a coefficient, variable (in our project it is only x) and strong.
 For example:
 ***
- ## ax ^ b, where a is the coefficient x is the variable and b is the presumption.
+ ## ax ^ b##, where a is the coefficient x is the variable and b is the presumption.
 
 * Polynom:
 A polynomial is constructed of several monomies
