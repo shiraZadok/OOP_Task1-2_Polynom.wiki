@@ -6,13 +6,15 @@ The project deals with Four main departments:
 Monom is built from a coefficient, variable (in our project it is only x) and strong.
 For example:
 ***
- ## ax ^ b##, where a is the coefficient x is the variable and b is the presumption.
+ ## ax ^ b
+where a is the coefficient x is the variable and b is the presumption.
 
 * Polynom:
 A polynomial is constructed of several monomies
 For example:
 ***
- ## ax^b+cx^d-ex^g, where a,c,e are coefficients, x is variable and b,d,g are power.
+ ## ax^b+cx^d-ex^g
+where a,c,e are coefficients, x is variable and b,d,g are power.
 
 * Complex Function:
 that build from Polynom and Monom that are connected by different operators
